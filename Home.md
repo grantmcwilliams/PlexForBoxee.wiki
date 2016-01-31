@@ -1,19 +1,19 @@
 #Install Instructions
 
-##Option 1 - Automated install from repository
+###Option 1 - Automated install from repository
 
 Navigate to Apps -> Repositories on your Boxee
 Click the + button on the top right to add the PlexforBoxee repository - http://grantmcwilliams.com/plexforboxee
 Browse the PlexforBoxee repository and add the Plexee App (a reboot may be necessary to see updates)
 
-##Option 2 - Manual install from repository
+###Option 2 - Manual install from repository
 
 Get root access to your Boxee via Boxee+hacks - http://boxeed.in/
 Download PlexforBoxee from http://grantmcwilliams.com/plexforboxee/download/plexee.plexforboxee-latest.zip
 Extract the zip file into /data/.boxee/UserData/apps on the Boxee
 
 
-##Option 3 - Self signed manual install
+###Option 3 - Self signed manual install
 
 If you have a closed device - then you'll need to get a developers certificate for your device.
 Login to your boxee account at http://www.boxee.tv
