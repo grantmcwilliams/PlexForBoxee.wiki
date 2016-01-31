@@ -9,6 +9,6 @@ PlexforBoxee is not made to be a clone of the official Plex app on other mediast
 
 ###How it works
 
-PlexforBoxee provides a custom Boxee Box application repository which includes the PlexforBoxee application and a signature file to allow your Boxee to install it. PlexforBoxee can also be installed manually if one wishes.
+PlexforBoxee provides a custom Boxee Box application repository which includes the PlexforBoxee application and a signature file to allow your Boxee to install it. Installing can be as simple as adding the repository and selecting the app. PlexforBoxee can also be installed manually via USB or FTP. 
 
 To install PlexforBoxee follow these [installation](https://github.com/grantmcwilliams/PlexForBoxee/wiki/Installation) instructions.
