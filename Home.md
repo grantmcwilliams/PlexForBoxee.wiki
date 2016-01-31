@@ -2,9 +2,9 @@
 
 ###Option 1 - Automated install from repository
 
-Navigate to Apps -> Repositories on your Boxee
-Click the + button on the top right to add the PlexforBoxee repository - http://grantmcwilliams.com/plexforboxee
-Browse the PlexforBoxee repository and add the Plexee App (a reboot may be necessary to see updates)
+1. Navigate to Apps -> Repositories on your Boxee
+1. Click the + button on the top right to add the PlexforBoxee repository - http://grantmcwilliams.com/plexforboxee
+1. Browse the PlexforBoxee repository and add the Plexee App (a reboot may be necessary to see updates)
 
 ###Option 2 - Manual install from repository
 
