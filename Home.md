@@ -8,16 +8,16 @@
 
 ###Option 2 - Manual install from repository
 
-Get root access to your Boxee via Boxee+hacks - http://boxeed.in/
-Download PlexforBoxee from http://grantmcwilliams.com/plexforboxee/download/plexee.plexforboxee-latest.zip
-Extract the zip file into /data/.boxee/UserData/apps on the Boxee
+1. Get root access to your Boxee via Boxee+hacks - http://boxeed.in/
+1. Download PlexforBoxee from http://grantmcwilliams.com/plexforboxee/download/plexee.plexforboxee-latest.zip
+1. Extract the zip file into /data/.boxee/UserData/apps on the Boxee
 
 
 ###Option 3 - Self signed manual install
 
 If you have a closed device - then you'll need to get a developers certificate for your device.
-Login to your boxee account at http://www.boxee.tv
-Go to the Developer section and follow the process to get a certificate
-Copy the certificate into a folder name BoxeeApps on the root of a usb stick/drive
-Copy the plexee folder into BoxeeApps as well
-Attach the usb stick/drive to the Boxee device - the plexee application should now be available under Favourites in Apps
+1. Login to your boxee account at http://www.boxee.tv
+1. Go to the Developer section and follow the process to get a certificate
+1. Copy the certificate into a folder name BoxeeApps on the root of a usb stick/drive
+1. Copy the plexee folder into BoxeeApps as well
+1. Attach the usb stick/drive to the Boxee device - the plexee application should now be available under Favourites in Apps
