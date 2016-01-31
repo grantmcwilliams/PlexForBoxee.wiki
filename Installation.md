@@ -1,4 +1,3 @@
-#Install Instructions
 
 ###Option 1 - Automated install from repository
 
