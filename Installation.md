@@ -16,11 +16,10 @@
 
 If you have a closed device - then you'll need to get a developers certificate for your device.
 
-1. Login to your boxee account at http://www.boxee.tv
-1. Go to the Developer section and follow the process to get a certificate
-1. Create a folder in the root of a usb stick/drive named BoxeeApps
-1. Copy the developer certificate into the folder named BoxeeApps 
-1. Copy the plexee.plexforboxee folder into the folder named BoxeeApps 
+1. Follow the steps at http://bbx.boxee.tv/developer to get a developer certificate.
+1. Create a folder in the root of a usb stick/drive named BoxeeApps.
+1. Copy the developer certificate into the BoxeeApps folder. 
+1. Copy the entire plexee.plexforboxee folder into the BoxeeApps folder.
 1. Edit the BoxeeApps/plexee.plexforboxee/descriptor.xml file and add <test-app>true</test-app>
 1. On the Boxee remove the old plexee app using the gui
 1. Attach the usb stick/drive to the Boxee device - the plexee application should now be available under Favourites in Apps
