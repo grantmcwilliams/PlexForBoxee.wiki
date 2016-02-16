@@ -15,6 +15,7 @@
 ###Option 3 - Self signed manual install
 
 If you have a closed device - then you'll need to get a developers certificate for your device.
+
 1. Login to your boxee account at http://www.boxee.tv
 1. Go to the Developer section and follow the process to get a certificate
 1. Copy the certificate into a folder name BoxeeApps on the root of a usb stick/drive
