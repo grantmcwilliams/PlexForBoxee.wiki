@@ -1,4 +1,4 @@
-===Contributing to PlexforBoxee===
+##Contributing to PlexforBoxee
 
 Contributions are welcome!
 
