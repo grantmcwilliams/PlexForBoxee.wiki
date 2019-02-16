@@ -2,7 +2,7 @@
 The repository is broken - I understand Grant can't sign the software anymore.
 So the only option now is the manual install.
 
-This is tested as of 16 Feb 2019. (Hamish)
+I tested this as of 16 Feb 2019.
 Sorry for the delay my Boxee box died a long drawn out death, but I have borrowed a friends to test this.
 
 **Only tested for a GDM connection to a local Plex server**
@@ -62,4 +62,4 @@ Phew!....
 
 All going well Plexee should be back up and running!
 I haven't tested everything - but I could at least play a movie.
-
+Good luck! - Hamish
