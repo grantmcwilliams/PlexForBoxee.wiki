@@ -1,25 +1,65 @@
+# Manual Install
+The repository is broken - I understand Grant can't sign the software anymore.
+So the only option now is the manual install.
 
-###Option 1 - Automated install from repository
+This is tested as of 16 Feb 2019. (Hamish)
+Sorry for the delay my Boxee box died a long drawn out death, but I have borrowed a friends to test this.
 
-1. Navigate to Apps -> Repositories on your Boxee
-1. Click the + button on the top right to add the PlexforBoxee repository - http://grantmcwilliams.com/plexforboxee
-1. Browse the PlexforBoxee repository and add the Plexee App (a reboot may be necessary to see updates)
+**Only tested for a GDM connection to a local Plex server**
 
-###Option 2 - Manual install from repository
+## Step 1. Download and install BoxeeHacks
+1. Download the latest zip from here: https://github.com/jinxo13/boxeehack
+1. Format an SD card to FAT32, name it BOXEE
+1. Copy everything inside the "install" folder of the downloaded boxeehack-master.zip file to the SD card root
+So when you browse to the SD card, install.sh should be in the root folder
+1. Copy the "hack" folder from boxeehack-master.zip to the SD card (so you now have the hack folder on the SD card)
+1. On the Boxee go to settings->Network->Servers
+1. Check "Enable Windows file sharing"
+1. In the "Host Name" field enter "boxeebox; sh /media/BOXEE/install.sh"
+When you exit out the Boxee's light should change to red, this indicates the hack is installing.
+The boxee will reboot.
 
-1. Get root access to your Boxee via Boxee+hacks - http://boxeed.in/
-1. Download PlexforBoxee from http://grantmcwilliams.com/plexforboxee/download/plexee.plexforboxee-latest.zip
-1. Extract the zip file into /data/.boxee/UserData/apps on the Boxee
+## Step 2. Install Plexee
+1. In the network settings get the Boxee IP Address
+1. Login via telnet: '''telnet <ip_address> 2323'''
+The password is ```secret```
+1. Get the plexee app:
+```
+wget http://grantmcwilliams.com/plexforboxee/download/plexee.plexforboxee-latest.zip
+cd /data/.boxee/UserData/apps
+unzip /data/hack/plexee.plexforboxee-latest.zip
+```
+2. Put the app into test mode
+You need to edit the descriptor.xml and add the line:
+```<test-app>true</test-app>```
+```
+cd plexee.plexforboxee
+nano descriptor.xml
+```
+So you end up with:
+```
+<app>
+    ...
+    <minversion>1.2</minversion>
+    <test-app>true</test-app>
+</app>
+```
 
+## Step 3. Allow unauthenticated access on your Plex server
+1. Go into Settings->Network"
+1. Change the following settings:
+```
+Secured Connections -> Can be Preferred or Disabled
+Enable local network discovery (GDM) -> Checked
+List of IP addresses and networks that are allowed without auth -> X.X.X.0/255.255.255.0```
+```
+The X.X.X should match your Boxee IP Address.
+i.e.
+If the address is 192.168.8.166, then you enter 192.168.8.0/255.255.255.0
 
-###Option 3 - Self signed manual install
+----
+Phew!....
 
-If you have a closed device - then you'll need to get a developers certificate for your device.
+All going well Plexee should be back up and running!
+I haven't tested everything - but I could at least play a movie.
 
-1. Follow the steps at http://bbx.boxee.tv/developer to get a developer certificate.
-1. Create a folder in the root of a usb stick/drive named BoxeeApps.
-1. Copy the developer certificate into the BoxeeApps folder. 
-1. Copy the entire plexee.plexforboxee folder into the BoxeeApps folder.
-1. Edit the BoxeeApps/plexee.plexforboxee/descriptor.xml file and add <test-app>true</test-app>
-1. On the Boxee remove the old plexee app using the gui
-1. Attach the usb stick/drive to the Boxee device - the plexee application should now be available under Favourites in Apps
