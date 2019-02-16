@@ -51,7 +51,7 @@ So you end up with:
 ```
 Secured Connections -> Can be Preferred or Disabled
 Enable local network discovery (GDM) -> Checked
-List of IP addresses and networks that are allowed without auth -> X.X.X.0/255.255.255.0```
+List of IP addresses and networks that are allowed without auth -> X.X.X.0/255.255.255.0
 ```
 The X.X.X should match your Boxee IP Address.
 i.e.
@@ -62,4 +62,5 @@ Phew!....
 
 All going well Plexee should be back up and running!
 I haven't tested everything - but I could at least play a movie.
+
 Good luck! - Hamish
